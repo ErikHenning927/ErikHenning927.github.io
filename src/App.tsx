@@ -282,6 +282,11 @@ export default function App() {
                     {service.title}
                   </h3>
                   <p className="mt-1 font-mono text-xs text-[#0066cc]">{service.tagline}</p>
+                  {service.idealFor && (
+                    <span className="mt-3 inline-flex w-fit rounded-md border border-zinc-200 bg-zinc-100 px-2.5 py-1 font-mono text-[10.5px] text-zinc-600">
+                      {service.idealFor}
+                    </span>
+                  )}
                   <p className="mt-3 text-sm leading-relaxed text-zinc-600">
                     {service.description}
                   </p>
@@ -294,10 +299,17 @@ export default function App() {
                     ))}
                   </ul>
                   {service.techLine && (
-                    <p className="mt-auto pt-5 font-mono text-[11px] leading-relaxed text-zinc-400">
+                    <p className="mt-5 font-mono text-[11px] leading-relaxed text-zinc-400">
                       {service.techLine}
                     </p>
                   )}
+                  <a
+                    href="#contact"
+                    className="mt-auto inline-flex items-center gap-1.5 border-t border-zinc-100 pt-4 text-xs font-semibold text-zinc-900 transition hover:text-[#0066cc]"
+                  >
+                    {t.servicesSection.ctaLabel}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </a>
                 </div>
               ))}
             </div>
@@ -382,6 +394,12 @@ export default function App() {
                     </h3>
                     <p className="mt-1 font-mono text-xs text-zinc-500">{project.subtitle}</p>
                     <p className="mt-3 text-sm leading-relaxed text-zinc-600">{project.summary}</p>
+                    {project.impactHighlight && (
+                      <div className="mt-4 flex items-start gap-2 rounded-lg border border-zinc-200/80 bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-800">
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0066cc]" />
+                        <span>{project.impactHighlight}</span>
+                      </div>
+                    )}
 
                     <div className="mt-5 flex flex-wrap gap-1.5">
                       {project.stack.slice(0, 6).map((tech) => (
@@ -466,6 +484,12 @@ export default function App() {
                     </h3>
                     <p className="mt-1 font-mono text-xs text-zinc-500">{item.subtitle}</p>
                     <p className="mt-3 text-sm leading-relaxed text-zinc-600">{item.summary}</p>
+                    {item.impactHighlight && (
+                      <div className="mt-4 flex items-start gap-2 rounded-lg border border-zinc-200/80 bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-800">
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0066cc]" />
+                        <span>{item.impactHighlight}</span>
+                      </div>
+                    )}
                     <div className="mt-5 flex flex-wrap gap-1.5">
                       {item.stack.slice(0, 6).map((tech) => (
                         <span

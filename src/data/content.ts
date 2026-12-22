@@ -20,6 +20,7 @@ export interface ProjectItem {
   subtitle: string;
   badge: string;
   summary: string;
+  impactHighlight?: string;
   problem: string;
   solution: string;
   decisions: string[];
@@ -37,6 +38,7 @@ export interface ServiceItem {
   icon: 'bot' | 'layers' | 'workflow';
   title: string;
   tagline: string;
+  idealFor?: string;
   description: string;
   deliverables: string[];
   techLine?: string;
@@ -83,6 +85,7 @@ export interface PortfolioContent {
     eyebrow: string;
     title: string;
     subtitle: string;
+    ctaLabel: string;
     items: ServiceItem[];
   };
   projectsSection: {
@@ -146,7 +149,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
     meta: {
       title: 'Erik Henning — Engenheiro de IA Sênior & Full Stack',
       description:
-        'Portfólio de Erik Henning — Engenheiro de IA Sênior & Full Stack (~10 anos). Agentes de IA em produção, guardrails, FinOps, SaaS multi-tenant, RAG, IA multimodal e integrações ERP/e-commerce.',
+        'Portfólio de Erik Henning — Engenheiro de IA Sênior & Full Stack (6+ anos). Automação segura com IA, sistemas web multi-tenant, RAG, IA multimodal e integrações ERP/e-commerce.',
     },
     nav: {
       services: 'Serviços',
@@ -164,46 +167,49 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       headline:
         'Ajudo empresas e empreendedores a eliminar trabalho manual repetitivo, lançar sistemas sob medida e conectar vendas, financeiro e atendimento — com Inteligência Artificial segura e custo previsível.',
       subheadline:
-        '~10 anos de experiência unindo desenvolvimento Full Stack (Python, Node.js, React), Engenharia de Dados e IA aplicada a operações de e-commerce, ERPs e produtos digitais.',
+        '6+ anos de experiência em desenvolvimento Full Stack (Python, Node.js, React), Engenharia de Dados e IA aplicada a operações reais de e-commerce, ERPs e produtos digitais.',
       primaryCta: 'Ver projetos na prática',
       secondaryCta: 'Pedir orçamento / Conversar',
       stats: [
-        { value: '~10 anos', label: 'Software, Dados & Operações' },
+        { value: '6+ anos', label: 'Desenvolvimento, Dados & IA' },
         { value: 'IA na Prática', label: 'Automação, Revisão & Assistentes' },
         { value: 'Sistemas Web', label: 'Do protótipo ao produto no ar' },
         { value: 'Integrações', label: 'E-commerce, ERPs, CRM & WhatsApp' },
       ],
     },
     servicesSection: {
-      eyebrow: 'Como posso ajudar sua empresa',
-      title: 'O que eu resolvo na prática',
+      eyebrow: 'Serviços & Consultoria',
+      title: 'Como gero resultado para sua operação',
       subtitle:
-        'Trabalho direto com você ou seu time — da ideia inicial ao sistema funcionando no ar, sem jargão desnecessário.',
+        'Cada projeto nasce focado em retorno prático — menos trabalho manual, menos erros operacionais e sistemas prontos para escalar com segurança.',
+      ctaLabel: 'Conversar sobre este serviço',
       items: [
         {
           icon: 'bot',
           title: 'Automação de Processos & Assistentes de IA',
           tagline: 'Menos trabalho manual, menos erros e mais velocidade',
+          idealFor: 'Ideal para: operações com alto volume manual',
           description:
-            'Automatizo rotinas repetitivas da sua operação: conferência de pedidos e financeiro, revisão de anúncios e documentos, atendimento inteligente e assistentes que consultam os dados da empresa sem inventar respostas.',
+            'Elimino rotinas repetitivas da sua operação com conferência automática de pedidos e financeiro, revisão de anúncios e documentos antes de publicar, e assistentes internos que consultam os dados reais da empresa sem inventar respostas.',
           deliverables: [
             'Conferência automática de pedidos, notas fiscais e planilhas',
             'Revisão de anúncios (vídeo, áudio e texto) antes de ir ao ar',
-            'Assistentes internos que respondem com base nos dados reais da empresa',
-            'Travas de segurança, aprovação humana e controle de custo de IA',
+            'Assistentes internos ancorados nos documentos e dados reais',
+            'Travas de segurança, aprovação humana e custo de IA sob controle',
           ],
           techLine: 'LangGraph · OpenAI API · Computer Use · RAG · Guardrails & FinOps',
         },
         {
           icon: 'layers',
           title: 'Sistemas Web, Painéis & Produtos Digitais (SaaS)',
-          tagline: 'Tire sua ideia ou sistema interno do papel até a produção',
+          tagline: 'Do protótipo ao produto pronto para clientes reais',
+          idealFor: 'Ideal para: startups, SaaS e sistemas internos',
           description:
-            'Desenvolvo aplicações web completas sob medida: plataformas para seus clientes acessarem com login próprio, painéis gerenciais com gráficos e exportação em Excel/PDF, e MVPs prontos para vender.',
+            'Desenvolvo plataformas completas sob medida: sistemas com login e dados isolados por cliente, painéis gerenciais que substituem planilhas lentas e relatórios prontos em PDF e Excel — pensados para evoluir sem gambiarra.',
           deliverables: [
-            'Plataformas multi-empresa com dados isolados por cliente',
-            'Dashboards gerenciais claros com relatórios em PDF, Excel e CSV',
-            'Sistemas internos para substituir planilhas lentas e processos soltos',
+            'Plataformas multi-empresa com segurança e isolamento por cliente',
+            'Dashboards claros com gráficos e exportação em PDF, Excel e CSV',
+            'Ferramentas internas sob medida para acelerar a operação do time',
             'Entrega completa: interface moderna, servidor, banco e deploy',
           ],
           techLine: 'React 19 · Next.js · TypeScript · Python/FastAPI · NestJS · PostgreSQL RLS',
@@ -211,14 +217,15 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
         {
           icon: 'workflow',
           title: 'Integração de Sistemas, E-commerce & Dados',
-          tagline: 'Faça suas ferramentas conversarem sem redigitação',
+          tagline: 'Suas ferramentas conversando sem redigitação',
+          idealFor: 'Ideal para: e-commerces, varejo e B2B',
           description:
-            'Conecto sua loja virtual, ERP, CRM, WhatsApp e planilhas para que pedidos, estoque, atendimento e repasses financeiros fluam automaticamente — com visibilidade real da margem.',
+            'Conecto loja virtual, ERP, CRM, WhatsApp e planilhas para que pedidos, estoque, atendimento e repasses financeiros fluam automaticamente — dando visibilidade real de vendas, taxas e margem.',
           deliverables: [
             'Integração entre marketplaces (VTEX, Mercado Livre, Shopee, Shopify) e ERPs (SAP)',
-            'Conciliação financeira de repasses, taxas de parcelamento e frete',
-            'Automação de atendimento e notificações integradas a CRM e WhatsApp',
-            'Painéis e perguntas em linguagem natural sobre os números do negócio',
+            'Conciliação automática de repasses, taxas de parcelamento e frete',
+            'Atendimento e alertas sincronizados com CRM e WhatsApp',
+            'Painéis e perguntas em linguagem simples sobre os números do negócio',
           ],
           techLine: 'Webhooks · Apache Kafka · BullMQ · Airflow · PostgreSQL / SQL Server · MCP',
         },
@@ -229,7 +236,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       title: 'Projetos Flagship',
       subtitle:
         'Clique em qualquer projeto para abrir o case study completo com decisões de arquitetura (ADRs), diagramas, screenshots reais e links.',
-      viewCase: 'Ver Case Study',
+      viewCase: 'Ver arquitetura e resultados',
       items: [
         {
           id: 'order-audit-lab',
@@ -239,6 +246,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'FinOps & Guardrails',
           summary:
             'Conferência automática de pedidos em sistemas antigos sem API — evita erros financeiros, bloqueia alterações acidentais e só aciona IA visual quando a tela muda.',
+          impactHighlight:
+            'Custo $0 no fluxo padrão + bloqueio total contra edições acidentais no ERP',
           problem:
             'Empresas querem automatizar conciliação em ERPs legados sem API, mas sofrem com três riscos: seletores frágeis que quebram em qualquer atualização de layout, custo alto/latência de agentes visuais puros e risco de alucinação ou clique acidental em botões destrutivos.',
           solution:
@@ -281,6 +290,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'IA Multimodal · Live Demo',
           summary:
             'Revisa automaticamente vídeos, locução e textos de anúncios de e-commerce contra a ficha técnica para evitar erros de voltagem/capacidade e devoluções.',
+          impactHighlight:
+            'Detecta erros de vídeo, locução e texto antes de publicar — evita devoluções',
           problem:
             'No e-commerce, um único anúncio de vídeo com voltagem, capacidade ou número de portas errado gera devoluções caras, reclamações e risco jurídico. Revisar manualmente cada frame, locução e texto não escala.',
           solution:
@@ -332,6 +343,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'RLS + KMS + MCP',
           summary:
             'Central de inteligência multi-empresa para equipes de e-commerce: analisa dados, gera gráficos e relatórios em PDF/Excel e conecta e-mail, Telegram e marketplaces com segurança por cliente.',
+          impactHighlight:
+            'Isolamento real por cliente no banco + gráficos e exportação PDF/Excel',
           problem:
             'Produtos de IA para B2B frequentemente falham em segurança multi-tenant: chaves de API guardadas em texto puro, isolamento apenas no código da aplicação e agentes sem memória compartilhada ou ferramentas auditáveis.',
           solution:
@@ -373,6 +386,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Streaming & DataOps',
           summary:
             'Monitora eventos e grandes volumes de dados em tempo real com um assistente de IA que ajuda o time a investigar problemas operacionais em segundos.',
+          impactHighlight:
+            'Investiga incidentes e grandes volumes de eventos em segundos via IA',
           problem:
             'Times de dados e operações precisam correlacionar eventos em tempo real, métricas analíticas e documentação operacional sem depender de dezenas de queries manuais durante incidentes.',
           solution:
@@ -413,6 +428,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Produto Publicado · PyPI',
           summary:
             'Painel leve publicado para Linux (PyPI) que acompanha placa de vídeo (GPU/VRAM), contêineres Docker e portas ocupadas em tempo real para evitar travamentos.',
+          impactHighlight:
+            'Publicado no PyPI (pip install surucucu) com menos de 0,5% de uso de CPU',
           problem:
             'Engenheiros que rodam modelos locais (PyTorch, Ollama, vLLM, ComfyUI) e stacks Docker no Linux perdem tempo com crashes inesperados de OOM na GPU, thermal throttling e portas TCP travadas por processos órfãos.',
           solution:
@@ -468,6 +485,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Enterprise · NDA-Safe',
           summary:
             'Automatiza trocas de pós-venda: analisa o pedido, encontra um produto equivalente em estoque com IA, atualiza o atendimento e envia um link no WhatsApp para o cliente aceitar em 1 clique.',
+          impactHighlight:
+            'Do pedido de troca ao aceite em 1 clique no WhatsApp com estoque real',
           problem:
             'Processos de troca em pós-venda de eletrodomésticos dependiam de análise manual de especificações técnicas (litragem, potência, voltagem), checagem de estoque em ERP e múltiplas trocas de mensagens no SAC.',
           solution:
@@ -502,6 +521,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Enterprise · NDA-Safe',
           summary:
             'Cruza vendas, comissões, fretes e repasses de marketplaces automaticamente e permite consultar os resultados comerciais e financeiros fazendo perguntas em linguagem simples.',
+          impactHighlight:
+            'Conciliação clara de repasses, taxas 1x–12x e perguntas em linguagem simples',
           problem:
             'Lojistas vendendo em múltiplos marketplaces (VTEX, Mercado Livre) perdem visibilidade de margens reais devido a comissões parceladas (1x–12x), fretes, rebates e divergências entre valor esperado e repassado.',
           solution:
@@ -544,7 +565,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       eyebrow: 'Trajetória & Credenciais',
       title: 'Experiência comprovada em produção',
       subtitle:
-        'Evolução consistente da análise e engenharia de dados até arquitetura Full Stack e Engenharia de IA aplicada a operações críticas.',
+        'Atuação focada em desenvolvimento Full Stack, Engenharia de Dados e Inteligência Artificial aplicada a operações reais de e-commerce e indústria.',
       items: [
         {
           period: 'Fev 2026 — Atual',
@@ -583,15 +604,6 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           location: 'Remoto',
           highlights: [
             'Automações, webapps e sistemas de conciliação sob medida conectando VTEX, Shopify e ERPs para operações de e-commerce.',
-          ],
-        },
-        {
-          period: 'Set 2016 — Set 2020',
-          role: 'Analista de Suporte Sênior & Analista de Dados',
-          company: 'Leads2B · Multibr',
-          location: 'Curitiba, PR',
-          highlights: [
-            'Diagnóstico de incidentes complexos, especificação técnica de produto e modelagem de dados em SQL Server e MySQL.',
           ],
         },
       ],
@@ -670,7 +682,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       eyebrow: 'Vamos construir juntos',
       title: 'Tem um projeto de IA, SaaS ou integração crítica?',
       subtitle:
-        'Atendo demandas freelance de escopo fechado, consultoria de arquitetura e contratos recorrentes — em português ou inglês.',
+        'Me conte em poucas linhas qual processo você quer automatizar ou qual sistema precisa tirar do papel — respondo em até 24h úteis com um plano objetivo de caminho, prazo e investimento.',
       location: 'Curitiba, PR — Brasil · Remoto Global',
       availability: 'Resposta rápida em até 24h úteis',
       copyEmail: 'Copiar e-mail',
@@ -684,7 +696,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
     meta: {
       title: 'Erik Henning — Senior AI Systems & Full Stack Engineer',
       description:
-        'Portfolio of Erik Henning — Senior AI Systems & Full Stack Engineer (~10 years). Production AI agents, guardrails, FinOps, multi-tenant SaaS, RAG, multimodal AI, and enterprise ERP/e-commerce integrations.',
+        'Portfolio of Erik Henning — Senior AI Systems & Full Stack Engineer (6+ years). Safe AI automation, multi-tenant web platforms, RAG, multimodal AI, and ERP/e-commerce integrations.',
     },
     nav: {
       services: 'Services',
@@ -702,28 +714,30 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       headline:
         'I help businesses and founders eliminate repetitive manual work, launch custom web software, and connect sales, finance, and support — using safe, cost-controlled AI.',
       subheadline:
-        '~10 years bridging Full Stack engineering (Python, Node.js, React), Data Engineering, and applied AI for e-commerce, ERPs, and digital products.',
+        '6+ years across Full Stack engineering (Python, Node.js, React), Data Engineering, and applied AI for real e-commerce, ERPs, and digital products.',
       primaryCta: 'See projects in action',
       secondaryCta: 'Request a quote / Talk',
       stats: [
-        { value: '~10 yrs', label: 'Software, Data & Operations' },
+        { value: '6+ yrs', label: 'Software, Data & AI' },
         { value: 'Applied AI', label: 'Automation, QA & Assistants' },
         { value: 'Web Systems', label: 'From prototype to live product' },
         { value: 'Integrations', label: 'E-commerce, ERPs, CRM & WhatsApp' },
       ],
     },
     servicesSection: {
-      eyebrow: 'How I can help your business',
-      title: 'What I solve in practice',
+      eyebrow: 'Services & Consulting',
+      title: 'Where I deliver measurable impact',
       subtitle:
-        'Direct collaboration from initial idea to a live, reliable system — clear business focus with zero unnecessary jargon.',
+        'Every engagement is built around practical business outcomes — less manual rework, fewer operational errors, and software engineered to scale safely.',
+      ctaLabel: 'Discuss this scope',
       items: [
         {
           icon: 'bot',
           title: 'Process Automation & AI Assistants',
           tagline: 'Less manual work, fewer mistakes, faster turnaround',
+          idealFor: 'Best for: manual-heavy operations & QA',
           description:
-            'I automate repetitive workflows across your operation: order and finance checks, ad and document QA, smart support triage, and internal assistants grounded in your real company data.',
+            'I remove repetitive bottlenecks across your operation with automated order and finance checks, ad and document QA before publishing, and internal assistants grounded in your real company data.',
           deliverables: [
             'Automated order, invoice, and spreadsheet reconciliation',
             'Ad QA (video, audio, and copy) before publishing',
@@ -735,9 +749,10 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
         {
           icon: 'layers',
           title: 'Custom Web Systems, Dashboards & SaaS',
-          tagline: 'Take your product idea or internal tool into production',
+          tagline: 'From prototype to a product ready for real customers',
+          idealFor: 'Best for: startups, SaaS & internal tools',
           description:
-            'I build complete custom web applications: multi-client platforms with individual logins, clear management dashboards with Excel/PDF exports, and sellable MVPs ready for real users.',
+            'I build complete custom web applications: multi-client platforms with isolated logins, clear management dashboards replacing slow spreadsheets, and PDF/Excel reporting — engineered to grow cleanly.',
           deliverables: [
             'Multi-tenant platforms with isolated data per client',
             'Clear management dashboards with PDF, Excel, and CSV reports',
@@ -750,8 +765,9 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           icon: 'workflow',
           title: 'System Integrations, E-commerce & Data',
           tagline: 'Make your tools talk without re-typing data',
+          idealFor: 'Best for: e-commerce, retail & B2B teams',
           description:
-            'I connect your storefront, ERP, CRM, WhatsApp, and spreadsheets so orders, inventory, support, and financial payouts flow automatically — with clear margin visibility.',
+            'I connect your storefront, ERP, CRM, WhatsApp, and spreadsheets so orders, inventory, support, and payouts flow automatically — giving clear visibility into sales, fees, and real margins.',
           deliverables: [
             'Marketplace (VTEX, Mercado Livre, Shopee, Shopify) & ERP (SAP) sync',
             'Payout reconciliation covering fees, installments, and shipping',
@@ -767,7 +783,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       title: 'Flagship Projects',
       subtitle:
         'Click any project to open its full case study with architecture decision records (ADRs), diagrams, real screenshots, and links.',
-      viewCase: 'View Case Study',
+      viewCase: 'View architecture & impact',
       items: [
         {
           id: 'order-audit-lab',
@@ -777,6 +793,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'FinOps & Guardrails',
           summary:
             'Automatically checks orders inside legacy systems with no API — prevents financial errors, blocks accidental edits, and only calls visual AI when the screen changes.',
+          impactHighlight:
+            '$0 cost on the happy path + full read-only blocking against accidental edits',
           problem:
             'Teams want to automate reconciliation on legacy ERPs with no API, but face three blockers: brittle DOM selectors, high cost/latency of pure vision agents, and risk of arithmetic hallucination or destructive clicks.',
           solution:
@@ -819,6 +837,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Multimodal AI · Live Demo',
           summary:
             'Automatically audits video ads, voiceover, and listing copy against product specs to prevent wrong voltage/capacity errors and costly returns.',
+          impactHighlight:
+            'Catches video, audio & copy mismatches before launch — cuts costly returns',
           problem:
             'A single e-commerce ad stating the wrong voltage, capacity, or door count causes costly returns and compliance risk. Manually checking every frame, audio track, and copy block does not scale.',
           solution:
@@ -870,6 +890,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'RLS + KMS + MCP',
           summary:
             'Multi-client intelligence workspace for e-commerce teams: analyzes data, creates charts and PDF/Excel reports, and connects email, Telegram, and marketplaces securely per tenant.',
+          impactHighlight:
+            'Database-enforced tenant isolation + live charts and PDF/Excel exports',
           problem:
             'B2B AI products routinely cut corners on multi-tenancy: plaintext API keys, app-layer-only tenant filtering, and siloed agents with no shared memory or auditable tool boundary.',
           solution:
@@ -911,6 +933,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Streaming & DataOps',
           summary:
             'Monitors live events and large-scale operational data with an AI assistant that helps teams investigate incidents in seconds.',
+          impactHighlight:
+            'Correlates live event streams & logs to diagnose incidents in seconds',
           problem:
             'Data and ops teams struggle to correlate real-time events, analytical metrics, and runbooks without writing dozens of manual queries during production incidents.',
           solution:
@@ -951,6 +975,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Published · PyPI',
           summary:
             'Lightweight Linux dashboard published on PyPI that tracks GPU/VRAM usage, Docker containers, and stuck ports in real time to prevent crashes.',
+          impactHighlight:
+            'Published on PyPI (pip install surucucu) with under 0.5% CPU overhead',
           problem:
             'Engineers running local models (PyTorch, Ollama, vLLM, ComfyUI) and Docker stacks on Linux lose time to sudden GPU OOM crashes, thermal throttling, and orphaned dev servers holding TCP ports.',
           solution:
@@ -1006,6 +1032,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Enterprise · NDA-Safe',
           summary:
             'Automates post-sales product exchanges: checks the order, finds an in-stock replacement with AI, updates support tickets, and sends a 1-click WhatsApp approval link.',
+          impactHighlight:
+            'From exchange ticket to 1-click WhatsApp approval backed by live ERP stock',
           problem:
             'Post-sales appliance exchanges required manual comparison of technical specs (capacity, wattage, voltage), ERP stock lookups, and slow back-and-forth support messaging.',
           solution:
@@ -1040,6 +1068,8 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           badge: 'Enterprise · NDA-Safe',
           summary:
             'Reconciles marketplace sales, fees, shipping, and payouts automatically — and lets managers ask commercial and financial questions in plain language.',
+          impactHighlight:
+            'Clear payout & 1x–12x fee reconciliation with plain-English Q&A',
           problem:
             'Sellers operating across multiple marketplaces (VTEX, Mercado Livre) lose margin visibility across installment fees (1x–12x), freight, rebates, and expected-vs-settled payouts.',
           solution:
@@ -1082,7 +1112,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       eyebrow: 'Track Record & Credentials',
       title: 'Proven production experience',
       subtitle:
-        'Consistent progression from data analysis and engineering to Full Stack architecture and applied AI Engineering in mission-critical operations.',
+        'Focused track record across Full Stack engineering, Data Engineering, and applied AI for real e-commerce and enterprise operations.',
       items: [
         {
           period: 'Feb 2026 — Present',
@@ -1121,15 +1151,6 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           location: 'Remote',
           highlights: [
             'Custom automation, web apps, and reconciliation systems connecting VTEX, Shopify, and ERPs for e-commerce clients.',
-          ],
-        },
-        {
-          period: 'Sep 2016 — Sep 2020',
-          role: 'Senior Support Analyst & Data Analyst',
-          company: 'Leads2B · Multibr',
-          location: 'Curitiba, BR',
-          highlights: [
-            'Complex incident diagnostics, technical product scoping, and relational data modeling in SQL Server and MySQL.',
           ],
         },
       ],
@@ -1208,7 +1229,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       eyebrow: "Let's build together",
       title: 'Need an AI system, SaaS product, or critical integration?',
       subtitle:
-        'Available for fixed-scope freelance builds, architecture consulting, and ongoing remote engagements — in English or Portuguese.',
+        'Tell me in a few lines what workflow you want to automate or what product you need to ship — I reply within 24 business hours with a clear plan, timeline, and estimate.',
       location: 'Curitiba, PR — Brazil · Remote Worldwide',
       availability: 'Replies within 24 business hours',
       copyEmail: 'Copy email',
