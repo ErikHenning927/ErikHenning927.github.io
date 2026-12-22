@@ -157,7 +157,7 @@ export function ArchDiagram({ id, compact = false }: ArchDiagramProps) {
 
   if (id === 'surucucu') {
     return (
-      <svg viewBox="0 0 640 300" className={cls} role="img" aria-label="Surucucu Multi-Agent Ecosystem Architecture">
+      <svg viewBox="0 0 640 300" className={cls} role="img" aria-label="Surucucu Monitor Linux Cockpit Architecture">
         <defs>
           <linearGradient id="sc-bg" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stopColor="#071618" />
@@ -168,54 +168,53 @@ export function ArchDiagram({ id, compact = false }: ArchDiagramProps) {
           </marker>
         </defs>
         <rect width="640" height="300" fill="url(#sc-bg)" rx="12" />
-        {/* Channels */}
-        <rect x="22" y="34" width="136" height="58" rx="8" fill="#0f1f2e" stroke="#38bdf8" />
-        <text x="90" y="59" fill="#38bdf8" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">Telegram Bot</text>
-        <text x="90" y="76" fill="#94a3b8" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Whisper · OFX · PDF</text>
+        <g stroke="#1e293b" strokeWidth="0.6" opacity="0.5">
+          {[60, 120, 180, 240].map((y) => (
+            <line key={y} x1="0" y1={y} x2="640" y2={y} />
+          ))}
+        </g>
 
-        <rect x="22" y="114" width="136" height="58" rx="8" fill="#0f1f2e" stroke="#38bdf8" />
-        <text x="90" y="139" fill="#38bdf8" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">Web / Mobile UI</text>
-        <text x="90" y="156" fill="#94a3b8" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Expo + Voice WebRTC</text>
+        {/* System Telemetry Collectors */}
+        <rect x="24" y="34" width="166" height="62" rx="8" fill="#06281e" stroke="#34d399" strokeWidth="1.4" />
+        <text x="107" y="59" fill="#34d399" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">NVIDIA CUDA / VRAM</text>
+        <text x="107" y="76" fill="#a7f3d0" fontSize="8.6" textAnchor="middle" fontFamily="JetBrains Mono, monospace">PCIe TX/RX · Temp · OOM</text>
 
-        <rect x="22" y="198" width="136" height="66" rx="8" fill="#06281e" stroke="#34d399" strokeWidth="1.4" />
-        <text x="90" y="222" fill="#34d399" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">surucucu-monitor</text>
-        <text x="90" y="238" fill="#a7f3d0" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">PyPI · GTK3 HUD</text>
-        <text x="90" y="253" fill="#6ee7b7" fontSize="8.2" textAnchor="middle" fontFamily="Inter, sans-serif">VRAM OOM · Docker · Ports</text>
+        <rect x="24" y="116" width="166" height="62" rx="8" fill="#0f1f2e" stroke="#38bdf8" strokeWidth="1.4" />
+        <text x="107" y="141" fill="#38bdf8" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">Async Docker Worker</text>
+        <text x="107" y="158" fill="#cbd5e1" fontSize="8.6" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Stats Stream · Start/Stop</text>
 
-        {/* Core API */}
-        <rect x="208" y="64" width="136" height="84" rx="10" fill="#0f172a" stroke="#22d3ee" strokeWidth="1.4" />
-        <text x="276" y="92" fill="#22d3ee" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">Core API</text>
-        <text x="276" y="110" fill="#cbd5e1" fontSize="9" textAnchor="middle" fontFamily="JetBrains Mono, monospace">FastAPI · JWT · RBAC</text>
-        <text x="276" y="127" fill="#94a3b8" fontSize="8.5" textAnchor="middle" fontFamily="Inter, sans-serif">OAuth + Realtime Proxy</text>
+        <rect x="24" y="198" width="166" height="62" rx="8" fill="#141e33" stroke="#a78bfa" strokeWidth="1.4" />
+        <text x="107" y="223" fill="#a78bfa" fontSize="10.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">TCP & Process Scanner</text>
+        <text x="107" y="240" fill="#ddd6fe" fontSize="8.6" textAnchor="middle" fontFamily="JetBrains Mono, monospace">[CUDA] [AI] [Dev] Tags</text>
 
-        {/* Postgres Queue */}
-        <rect x="208" y="176" width="136" height="72" rx="10" fill="#06281e" stroke="#34d399" strokeWidth="1.3" />
-        <text x="276" y="203" fill="#34d399" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">PostgreSQL</text>
-        <text x="276" y="220" fill="#a7f3d0" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">SKIP LOCKED Queue</text>
-        <text x="276" y="235" fill="#6ee7b7" fontSize="8.5" textAnchor="middle" fontFamily="Inter, sans-serif">FTS Vault + Checkpointer</text>
+        {/* Core Engine */}
+        <rect x="234" y="78" width="168" height="138" rx="10" fill="#0f172a" stroke="#22d3ee" strokeWidth="1.5" />
+        <text x="318" y="108" fill="#22d3ee" fontSize="11.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">Surucucu Core</text>
+        <text x="318" y="128" fill="#e2e8f0" fontSize="9.2" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Python 3.9+ · &lt;0.5% CPU</text>
+        <rect x="252" y="142" width="132" height="24" rx="5" fill="#1e293b" stroke="#fbbf24" />
+        <text x="318" y="158" fill="#fbbf24" fontSize="8.5" fontWeight="600" textAnchor="middle" fontFamily="JetBrains Mono, monospace">30s Sparkline & Alerts</text>
+        <text x="318" y="185" fill="#94a3b8" fontSize="8.5" textAnchor="middle" fontFamily="Inter, sans-serif">hud_config.json state</text>
+        <text x="318" y="201" fill="#6ee7b7" fontSize="8.2" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Risk: &lt;70% · 70–87% · ≥88%</text>
 
-        {/* Brain Worker */}
-        <rect x="394" y="54" width="222" height="96" rx="10" fill="#141e33" stroke="#a78bfa" strokeWidth="1.5" />
-        <text x="505" y="82" fill="#a78bfa" fontSize="11.5" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">LangGraph 1.x Brain Worker</text>
-        <text x="505" y="102" fill="#e2e8f0" fontSize="9.2" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Thinking + Native HITL interrupt()</text>
-        <text x="505" y="120" fill="#cbd5e1" fontSize="8.8" textAnchor="middle" fontFamily="Inter, sans-serif">Finance · Calendar · Prices · Career</text>
-        <text x="505" y="136" fill="#94a3b8" fontSize="8.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">MCP Tools (Playwright, GitHub)</text>
+        {/* Outputs */}
+        <rect x="446" y="48" width="170" height="84" rx="10" fill="#0f1f38" stroke="#38bdf8" strokeWidth="1.4" />
+        <text x="531" y="76" fill="#38bdf8" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">GTK3 Glassmorphic HUD</text>
+        <text x="531" y="95" fill="#cbd5e1" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">Cairo · Wayland / X11</text>
+        <text x="531" y="113" fill="#94a3b8" fontSize="8.4" textAnchor="middle" fontFamily="Inter, sans-serif">Alpha slider · Pin on top</text>
 
-        {/* Observability */}
-        <rect x="394" y="176" width="222" height="72" rx="10" fill="#1a170c" stroke="#fbbf24" strokeWidth="1.3" />
-        <text x="505" y="203" fill="#fbbf24" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">LLMOps & Observability</text>
-        <text x="505" y="222" fill="#fde68a" fontSize="9" textAnchor="middle" fontFamily="JetBrains Mono, monospace">OpenTelemetry · Tempo · Langfuse</text>
-        <text x="505" y="237" fill="#fcd34d" fontSize="8.6" textAnchor="middle" fontFamily="Inter, sans-serif">Prometheus + Grafana Dashboards</text>
+        <rect x="446" y="160" width="170" height="86" rx="10" fill="#06281e" stroke="#34d399" strokeWidth="1.4" />
+        <text x="531" y="188" fill="#34d399" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Inter, sans-serif">CLI & PyPI Package</text>
+        <text x="531" y="207" fill="#a7f3d0" fontSize="8.8" textAnchor="middle" fontFamily="JetBrains Mono, monospace">pip install surucucu</text>
+        <text x="531" y="225" fill="#6ee7b7" fontSize="8.4" textAnchor="middle" fontFamily="JetBrains Mono, monospace">--ports · --kill-port</text>
 
         {/* Arrows */}
-        <line x1="158" y1="64" x2="206" y2="96" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
-        <line x1="158" y1="142" x2="206" y2="116" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
-        <line x1="276" y1="148" x2="276" y2="174" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
-        <line x1="344" y1="106" x2="392" y2="106" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
-        <line x1="344" y1="212" x2="392" y2="124" stroke="#34d399" strokeWidth="1.2" strokeDasharray="4 2" markerEnd="url(#sc-arr)" />
-        <line x1="505" y1="150" x2="505" y2="174" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
+        <line x1="190" y1="65" x2="232" y2="112" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
+        <line x1="190" y1="147" x2="232" y2="147" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
+        <line x1="190" y1="229" x2="232" y2="182" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
+        <line x1="402" y1="124" x2="444" y2="90" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
+        <line x1="402" y1="170" x2="444" y2="203" stroke="#34d399" strokeWidth="1.4" markerEnd="url(#sc-arr)" />
 
-        <text x="320" y="286" fill="#64748b" fontSize="9" fontFamily="JetBrains Mono, monospace" textAnchor="middle">SURUCUCU ECOSYSTEM · MULTI-AGENT + LINUX COCKPIT</text>
+        <text x="320" y="286" fill="#64748b" fontSize="9" fontFamily="JetBrains Mono, monospace" textAnchor="middle">SURUCUCU MONITOR · LINUX AI &amp; DEV OBSERVABILITY HUD</text>
       </svg>
     );
   }
