@@ -221,11 +221,11 @@ export default function App() {
               {/* Clean framed portrait */}
               <div className="flex justify-center lg:col-span-4 lg:justify-end">
                 <div className="w-full max-w-[270px] rounded-2xl border border-zinc-200 bg-white p-2.5 shadow-sm shadow-zinc-950/[0.03]">
-                  <div className="aspect-[4/5] overflow-hidden rounded-xl bg-zinc-100">
+                  <div className="aspect-[9/10] overflow-hidden rounded-xl bg-zinc-100">
                     <img
                       src="/images/avatar.png"
                       alt="Erik Henning"
-                      className="h-full w-full object-cover object-top"
+                      className="h-full w-full object-cover object-center"
                     />
                   </div>
                   <div className="mt-2.5 flex items-center justify-between px-1 font-mono text-[11px] text-zinc-500">
@@ -293,6 +293,11 @@ export default function App() {
                       </li>
                     ))}
                   </ul>
+                  {service.techLine && (
+                    <p className="mt-auto pt-5 font-mono text-[11px] leading-relaxed text-zinc-400">
+                      {service.techLine}
+                    </p>
+                  )}
                 </div>
               ))}
             </div>

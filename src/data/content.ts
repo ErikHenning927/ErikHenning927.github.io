@@ -39,6 +39,7 @@ export interface ServiceItem {
   tagline: string;
   description: string;
   deliverables: string[];
+  techLine?: string;
 }
 
 export interface ExperienceItem {
@@ -156,67 +157,70 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       cta: 'Falar sobre projeto',
     },
     hero: {
-      status: 'Disponível para freelance, consultoria e projetos remotos (BR & Global)',
+      status: 'Disponível para projetos freelance, consultoria e remoto (BR & Global)',
       greeting: 'Erik Henning',
-      name: 'Engenharia de IA & Full Stack para produção.',
-      role: 'Senior AI Systems & Full Stack Engineer · Python · Node/NestJS · React/Next.js',
+      name: 'Sistemas web, automação com IA e integrações que resolvem gargalos reais.',
+      role: 'Engenheiro de IA Sênior & Full Stack · Sistemas sob medida · E-commerce & Dados',
       headline:
-        'Construo agentes de IA auditáveis, produtos SaaS multi-tenant e integrações críticas de e-commerce/ERP — do protótipo à produção com controle de custo e segurança.',
+        'Ajudo empresas e empreendedores a eliminar trabalho manual repetitivo, lançar sistemas sob medida e conectar vendas, financeiro e atendimento — com Inteligência Artificial segura e custo previsível.',
       subheadline:
-        '~10 anos em tecnologia unindo engenharia de dados, microsserviços distribuídos e orquestração moderna de LLMs (LangGraph, MCP, Computer Use, RAG e IA multimodal).',
-      primaryCta: 'Explorar Projetos Flagship',
-      secondaryCta: 'Solicitar Escopo / Contato',
+        '~10 anos de experiência unindo desenvolvimento Full Stack (Python, Node.js, React), Engenharia de Dados e IA aplicada a operações de e-commerce, ERPs e produtos digitais.',
+      primaryCta: 'Ver projetos na prática',
+      secondaryCta: 'Pedir orçamento / Conversar',
       stats: [
-        { value: '~10 anos', label: 'Engenharia de Software & Dados' },
-        { value: 'Produção', label: 'Agentes, RAG, MCP & Multimodal' },
-        { value: 'Full Stack', label: 'FastAPI · NestJS · React 19 / Next.js' },
-        { value: 'Enterprise', label: 'SAP · VTEX · Kafka · PostgreSQL RLS' },
+        { value: '~10 anos', label: 'Software, Dados & Operações' },
+        { value: 'IA na Prática', label: 'Automação, Revisão & Assistentes' },
+        { value: 'Sistemas Web', label: 'Do protótipo ao produto no ar' },
+        { value: 'Integrações', label: 'E-commerce, ERPs, CRM & WhatsApp' },
       ],
     },
     servicesSection: {
-      eyebrow: 'Como posso ajudar',
-      title: 'Escopos contratáveis de alto impacto',
+      eyebrow: 'Como posso ajudar sua empresa',
+      title: 'O que eu resolvo na prática',
       subtitle:
-        'Atuação direta de ponta a ponta — da definição de arquitetura e ADRs até a entrega containerizada, testável e observável.',
+        'Trabalho direto com você ou seu time — da ideia inicial ao sistema funcionando no ar, sem jargão desnecessário.',
       items: [
         {
           icon: 'bot',
-          title: 'Agentes de IA & Automação Segura',
-          tagline: 'Guardrails, FinOps & Human-in-the-Loop',
+          title: 'Automação de Processos & Assistentes de IA',
+          tagline: 'Menos trabalho manual, menos erros e mais velocidade',
           description:
-            'Automação inteligente de backoffice, conciliação financeira, auditoria multimodal (vídeo/áudio/imagem/texto) e Computer Use híbrido — sem alucinação matemática nem custos descontrolados de LLM.',
+            'Automatizo rotinas repetitivas da sua operação: conferência de pedidos e financeiro, revisão de anúncios e documentos, atendimento inteligente e assistentes que consultam os dados da empresa sem inventar respostas.',
           deliverables: [
-            'Fast-Path determinístico + Fallback visual/LLM',
-            'Aritmética exata em código & saídas tipadas (Pydantic)',
-            'Defesa em profundidade (read-only) & telemetria FinOps',
-            'Fila de revisão humana (HITL) com evidência rastreável',
+            'Conferência automática de pedidos, notas fiscais e planilhas',
+            'Revisão de anúncios (vídeo, áudio e texto) antes de ir ao ar',
+            'Assistentes internos que respondem com base nos dados reais da empresa',
+            'Travas de segurança, aprovação humana e controle de custo de IA',
           ],
+          techLine: 'LangGraph · OpenAI API · Computer Use · RAG · Guardrails & FinOps',
         },
         {
           icon: 'layers',
-          title: 'SaaS Full Stack + IA Multi-Tenant',
-          tagline: 'Do MVP técnico à arquitetura escalável',
+          title: 'Sistemas Web, Painéis & Produtos Digitais (SaaS)',
+          tagline: 'Tire sua ideia ou sistema interno do papel até a produção',
           description:
-            'Aplicações web completas combinando backends assíncronos rápidos (FastAPI / NestJS), frontends modernos (React 19 / Next.js) e isolamento rigoroso por cliente desde o banco de dados.',
+            'Desenvolvo aplicações web completas sob medida: plataformas para seus clientes acessarem com login próprio, painéis gerenciais com gráficos e exportação em Excel/PDF, e MVPs prontos para vender.',
           deliverables: [
-            'PostgreSQL FORCE ROW LEVEL SECURITY + Cofre KMS',
-            'RAG & memória compartilhada com pgvector / Qdrant',
-            'Servidores e conectores MCP (Model Context Protocol)',
-            'Generative UI, streaming SSE e exportação PDF/XLSX',
+            'Plataformas multi-empresa com dados isolados por cliente',
+            'Dashboards gerenciais claros com relatórios em PDF, Excel e CSV',
+            'Sistemas internos para substituir planilhas lentas e processos soltos',
+            'Entrega completa: interface moderna, servidor, banco e deploy',
           ],
+          techLine: 'React 19 · Next.js · TypeScript · Python/FastAPI · NestJS · PostgreSQL RLS',
         },
         {
           icon: 'workflow',
-          title: 'Integrações ERP, E-commerce & Dados',
-          tagline: 'Eventos em tempo real & copilotos analíticos',
+          title: 'Integração de Sistemas, E-commerce & Dados',
+          tagline: 'Faça suas ferramentas conversarem sem redigitação',
           description:
-            'Conexão resiliente entre ERPs (SAP), plataformas de e-commerce (VTEX, Mercado Livre, Shopee), CRMs (Zendesk) e pipelines analíticos que transformam dados operacionais em decisões.',
+            'Conecto sua loja virtual, ERP, CRM, WhatsApp e planilhas para que pedidos, estoque, atendimento e repasses financeiros fluam automaticamente — com visibilidade real da margem.',
           deliverables: [
-            'Webhooks de alto volume com filas (Kafka / BullMQ / Postgres)',
-            'Pipelines ETL/ELT, CDC (Debezium) e Star Schema',
-            'Text-to-SQL seguro sobre views de conciliação financeira',
-            'Observabilidade com OpenTelemetry, Prometheus e Grafana',
+            'Integração entre marketplaces (VTEX, Mercado Livre, Shopee, Shopify) e ERPs (SAP)',
+            'Conciliação financeira de repasses, taxas de parcelamento e frete',
+            'Automação de atendimento e notificações integradas a CRM e WhatsApp',
+            'Painéis e perguntas em linguagem natural sobre os números do negócio',
           ],
+          techLine: 'Webhooks · Apache Kafka · BullMQ · Airflow · PostgreSQL / SQL Server · MCP',
         },
       ],
     },
@@ -234,7 +238,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Conciliação Financeira Read-Only · Hybrid Computer Use',
           badge: 'FinOps & Guardrails',
           summary:
-            'Benchmark arquitetural que combina Playwright Fast-Path ($0 / ~300 ms) com fallback visual Computer Use diante de quebra de DOM (V1 → V2) em ERP legado, mantendo toda matemática em centavos no Python.',
+            'Conferência automática de pedidos em sistemas antigos sem API — evita erros financeiros, bloqueia alterações acidentais e só aciona IA visual quando a tela muda.',
           problem:
             'Empresas querem automatizar conciliação em ERPs legados sem API, mas sofrem com três riscos: seletores frágeis que quebram em qualquer atualização de layout, custo alto/latência de agentes visuais puros e risco de alucinação ou clique acidental em botões destrutivos.',
           solution:
@@ -276,7 +280,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Auditoria Multimodal de Anúncios (Vídeo, Áudio & Texto)',
           badge: 'IA Multimodal · Live Demo',
           summary:
-            'Plataforma local/Docker que audita comerciais de e-commerce cruzando quadros de vídeo, narração e descrição escrita contra a ficha técnica oficial — destacando divergências com timestamps exatos e revisão humana.',
+            'Revisa automaticamente vídeos, locução e textos de anúncios de e-commerce contra a ficha técnica para evitar erros de voltagem/capacidade e devoluções.',
           problem:
             'No e-commerce, um único anúncio de vídeo com voltagem, capacidade ou número de portas errado gera devoluções caras, reclamações e risco jurídico. Revisar manualmente cada frame, locução e texto não escala.',
           solution:
@@ -327,7 +331,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'SaaS Multi-Tenant de IA para Operações de E-commerce',
           badge: 'RLS + KMS + MCP',
           summary:
-            'Plataforma SaaS multi-tenant combinando modelos de raciocínio via Responses API, memória compartilhada em grafo neural (`pgvector`), MCP Hub extensível e Generative UI com segurança em nível de banco.',
+            'Central de inteligência multi-empresa para equipes de e-commerce: analisa dados, gera gráficos e relatórios em PDF/Excel e conecta e-mail, Telegram e marketplaces com segurança por cliente.',
           problem:
             'Produtos de IA para B2B frequentemente falham em segurança multi-tenant: chaves de API guardadas em texto puro, isolamento apenas no código da aplicação e agentes sem memória compartilhada ou ferramentas auditáveis.',
           solution:
@@ -368,7 +372,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Engenharia de Dados em Tempo Real + Agentes LangGraph',
           badge: 'Streaming & DataOps',
           summary:
-            'Plataforma que integra CDC (Debezium), streaming Apache Kafka, analytics ClickHouse, séries temporais TimescaleDB e busca vetorial Qdrant com orquestração de agentes LangGraph e observabilidade completa.',
+            'Monitora eventos e grandes volumes de dados em tempo real com um assistente de IA que ajuda o time a investigar problemas operacionais em segundos.',
           problem:
             'Times de dados e operações precisam correlacionar eventos em tempo real, métricas analíticas e documentação operacional sem depender de dezenas de queries manuais durante incidentes.',
           solution:
@@ -408,7 +412,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Cockpit HUD Nativo Linux para IA, VRAM, Docker & Portas (PyPI)',
           badge: 'Produto Publicado · PyPI',
           summary:
-            'Cockpit HUD flutuante e translúcido em GTK3 + Cairo (`<0.5%` CPU) publicado no PyPI para desenvolvedores e engenheiros de IA no Linux: alerta preditivo de VRAM OOM, streaming Docker assíncrono e CLI gerenciador de portas TCP.',
+            'Painel leve publicado para Linux (PyPI) que acompanha placa de vídeo (GPU/VRAM), contêineres Docker e portas ocupadas em tempo real para evitar travamentos.',
           problem:
             'Engenheiros que rodam modelos locais (PyTorch, Ollama, vLLM, ComfyUI) e stacks Docker no Linux perdem tempo com crashes inesperados de OOM na GPU, thermal throttling e portas TCP travadas por processos órfãos.',
           solution:
@@ -463,7 +467,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Pós-Venda em Larga Escala · Kafka + Qdrant + ERP + CRM',
           badge: 'Enterprise · NDA-Safe',
           summary:
-            'Arquitetura orientada a eventos que intercepta Ordens de Serviço via webhook, sugere produtos equivalentes com IA (RAG + estoque real no ERP), sincroniza CRM (Zendesk) e envia Magic Link via WhatsApp para decisão do consumidor.',
+            'Automatiza trocas de pós-venda: analisa o pedido, encontra um produto equivalente em estoque com IA, atualiza o atendimento e envia um link no WhatsApp para o cliente aceitar em 1 clique.',
           problem:
             'Processos de troca em pós-venda de eletrodomésticos dependiam de análise manual de especificações técnicas (litragem, potência, voltagem), checagem de estoque em ERP e múltiplas trocas de mensagens no SAC.',
           solution:
@@ -497,7 +501,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Plataforma B2B · Next.js 16 + NestJS + BullMQ + pgvector',
           badge: 'Enterprise · NDA-Safe',
           summary:
-            'Monorepo de gestão comercial e financeira para sellers de marketplaces com ingestão de webhooks em tempo real (BullMQ), views SQL de repasse esperado x creditado e microsserviço RAG de schema para Text-to-SQL.',
+            'Cruza vendas, comissões, fretes e repasses de marketplaces automaticamente e permite consultar os resultados comerciais e financeiros fazendo perguntas em linguagem simples.',
           problem:
             'Lojistas vendendo em múltiplos marketplaces (VTEX, Mercado Livre) perdem visibilidade de margens reais devido a comissões parceladas (1x–12x), fretes, rebates e divergências entre valor esperado e repassado.',
           solution:
@@ -691,67 +695,70 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       cta: 'Discuss a project',
     },
     hero: {
-      status: 'Available for freelance, architecture consulting & remote roles (Global)',
+      status: 'Available for freelance projects, consulting & remote roles (Global)',
       greeting: 'Erik Henning',
-      name: 'Production AI & Full Stack Engineering.',
-      role: 'Senior AI Systems & Full Stack Engineer · Python · Node/NestJS · React/Next.js',
+      name: 'Web systems, AI automation, and integrations that solve real bottlenecks.',
+      role: 'Senior AI Systems & Full Stack Engineer · Custom Software · E-commerce & Data',
       headline:
-        'I build auditable AI agents, multi-tenant SaaS platforms, and mission-critical ERP/e-commerce integrations — from architecture to production with strict cost and safety controls.',
+        'I help businesses and founders eliminate repetitive manual work, launch custom web software, and connect sales, finance, and support — using safe, cost-controlled AI.',
       subheadline:
-        '~10 years in tech bridging data engineering, distributed microservices, and modern LLM orchestration (LangGraph, MCP, Computer Use, RAG, and multimodal AI).',
-      primaryCta: 'Explore Flagship Projects',
-      secondaryCta: 'Request Scope / Contact',
+        '~10 years bridging Full Stack engineering (Python, Node.js, React), Data Engineering, and applied AI for e-commerce, ERPs, and digital products.',
+      primaryCta: 'See projects in action',
+      secondaryCta: 'Request a quote / Talk',
       stats: [
-        { value: '~10 yrs', label: 'Software & Data Engineering' },
-        { value: 'Production', label: 'Agents, RAG, MCP & Multimodal' },
-        { value: 'Full Stack', label: 'FastAPI · NestJS · React 19 / Next.js' },
-        { value: 'Enterprise', label: 'SAP · VTEX · Kafka · PostgreSQL RLS' },
+        { value: '~10 yrs', label: 'Software, Data & Operations' },
+        { value: 'Applied AI', label: 'Automation, QA & Assistants' },
+        { value: 'Web Systems', label: 'From prototype to live product' },
+        { value: 'Integrations', label: 'E-commerce, ERPs, CRM & WhatsApp' },
       ],
     },
     servicesSection: {
-      eyebrow: 'How I can help',
-      title: 'High-impact freelance & consulting scopes',
+      eyebrow: 'How I can help your business',
+      title: 'What I solve in practice',
       subtitle:
-        'Direct end-to-end execution — from architecture and ADRs to containerized, tested, and observable production delivery.',
+        'Direct collaboration from initial idea to a live, reliable system — clear business focus with zero unnecessary jargon.',
       items: [
         {
           icon: 'bot',
-          title: 'AI Agents & Safe Automation',
-          tagline: 'Guardrails, FinOps & Human-in-the-Loop',
+          title: 'Process Automation & AI Assistants',
+          tagline: 'Less manual work, fewer mistakes, faster turnaround',
           description:
-            'Intelligent back-office automation, financial reconciliation, multimodal QA (video/audio/image/text), and hybrid Computer Use — eliminating arithmetic hallucinations and runaway LLM bills.',
+            'I automate repetitive workflows across your operation: order and finance checks, ad and document QA, smart support triage, and internal assistants grounded in your real company data.',
           deliverables: [
-            'Deterministic Fast-Path + Visual/LLM Fallback',
-            'Exact arithmetic in code & typed outputs (Pydantic)',
-            'Read-only defense-in-depth & FinOps telemetry',
-            'Human review queues (HITL) with traceable evidence',
+            'Automated order, invoice, and spreadsheet reconciliation',
+            'Ad QA (video, audio, and copy) before publishing',
+            'Internal assistants answering from verified company data',
+            'Safety guardrails, human approval, and AI cost controls',
           ],
+          techLine: 'LangGraph · OpenAI API · Computer Use · RAG · Guardrails & FinOps',
         },
         {
           icon: 'layers',
-          title: 'Multi-Tenant Full Stack + AI SaaS',
-          tagline: 'From technical MVP to scalable architecture',
+          title: 'Custom Web Systems, Dashboards & SaaS',
+          tagline: 'Take your product idea or internal tool into production',
           description:
-            'End-to-end web products combining fast async backends (FastAPI / NestJS), modern frontends (React 19 / Next.js), and database-enforced tenant isolation.',
+            'I build complete custom web applications: multi-client platforms with individual logins, clear management dashboards with Excel/PDF exports, and sellable MVPs ready for real users.',
           deliverables: [
-            'PostgreSQL FORCE ROW LEVEL SECURITY + KMS Vault',
-            'RAG & shared agent memory via pgvector / Qdrant',
-            'Extensible MCP servers & connectors',
-            'Generative UI, SSE streaming & PDF/XLSX exports',
+            'Multi-tenant platforms with isolated data per client',
+            'Clear management dashboards with PDF, Excel, and CSV reports',
+            'Internal tools replacing slow spreadsheets and manual workarounds',
+            'End-to-end delivery: UI, backend, database, and deployment',
           ],
+          techLine: 'React 19 · Next.js · TypeScript · Python/FastAPI · NestJS · PostgreSQL RLS',
         },
         {
           icon: 'workflow',
-          title: 'ERP, E-commerce & Data Pipelines',
-          tagline: 'Real-time events & analytical copilots',
+          title: 'System Integrations, E-commerce & Data',
+          tagline: 'Make your tools talk without re-typing data',
           description:
-            'Resilient integrations across ERPs (SAP), marketplaces (VTEX, Mercado Livre, Shopee), CRMs (Zendesk), and analytical data stacks that turn operational events into action.',
+            'I connect your storefront, ERP, CRM, WhatsApp, and spreadsheets so orders, inventory, support, and financial payouts flow automatically — with clear margin visibility.',
           deliverables: [
-            'High-volume webhook ingestion (Kafka / BullMQ / Postgres)',
-            'ETL/ELT pipelines, Debezium CDC & Star Schema modeling',
-            'Grounded Text-to-SQL over financial reconciliation views',
-            'OpenTelemetry, Prometheus, Loki & Grafana observability',
+            'Marketplace (VTEX, Mercado Livre, Shopee, Shopify) & ERP (SAP) sync',
+            'Payout reconciliation covering fees, installments, and shipping',
+            'Automated customer support & alerts across CRM and WhatsApp',
+            'Dashboards and plain-English Q&A over business numbers',
           ],
+          techLine: 'Webhooks · Apache Kafka · BullMQ · Airflow · PostgreSQL / SQL Server · MCP',
         },
       ],
     },
@@ -769,7 +776,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Read-Only Financial Reconciliation · Hybrid Computer Use',
           badge: 'FinOps & Guardrails',
           summary:
-            'Architectural benchmark pairing deterministic Playwright Fast-Path ($0 / ~300 ms) with Visual Computer Use fallback when a legacy ERP layout mutates (V1 → V2) — keeping all math in integer cents in Python.',
+            'Automatically checks orders inside legacy systems with no API — prevents financial errors, blocks accidental edits, and only calls visual AI when the screen changes.',
           problem:
             'Teams want to automate reconciliation on legacy ERPs with no API, but face three blockers: brittle DOM selectors, high cost/latency of pure vision agents, and risk of arithmetic hallucination or destructive clicks.',
           solution:
@@ -811,7 +818,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Multimodal Ad Auditing (Video, Audio & Copy)',
           badge: 'Multimodal AI · Live Demo',
           summary:
-            'Dockerized multimodal QA platform auditing e-commerce video ads across frames, voiceover, and listing copy against product specs — surfacing mismatches with exact timestamps and human review.',
+            'Automatically audits video ads, voiceover, and listing copy against product specs to prevent wrong voltage/capacity errors and costly returns.',
           problem:
             'A single e-commerce ad stating the wrong voltage, capacity, or door count causes costly returns and compliance risk. Manually checking every frame, audio track, and copy block does not scale.',
           solution:
@@ -862,7 +869,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Multi-Tenant AI SaaS for E-commerce Operations',
           badge: 'RLS + KMS + MCP',
           summary:
-            'Multi-tenant SaaS platform combining frontier reasoning via Responses API, shared neural memory (`pgvector`), an extensible MCP Hub, and Generative UI with database-level tenant isolation.',
+            'Multi-client intelligence workspace for e-commerce teams: analyzes data, creates charts and PDF/Excel reports, and connects email, Telegram, and marketplaces securely per tenant.',
           problem:
             'B2B AI products routinely cut corners on multi-tenancy: plaintext API keys, app-layer-only tenant filtering, and siloed agents with no shared memory or auditable tool boundary.',
           solution:
@@ -903,7 +910,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Real-Time Data Engineering + LangGraph Agents',
           badge: 'Streaming & DataOps',
           summary:
-            'Unified platform bridging Debezium CDC, Apache Kafka streaming, ClickHouse OLAP, TimescaleDB time-series, and Qdrant vector search with LangGraph agent orchestration and full observability.',
+            'Monitors live events and large-scale operational data with an AI assistant that helps teams investigate incidents in seconds.',
           problem:
             'Data and ops teams struggle to correlate real-time events, analytical metrics, and runbooks without writing dozens of manual queries during production incidents.',
           solution:
@@ -943,7 +950,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'Native Linux AI, VRAM, Docker & Ports Cockpit (PyPI)',
           badge: 'Published · PyPI',
           summary:
-            'Lightweight glassmorphic GTK3 + Cairo HUD (`<0.5%` CPU) published on PyPI for Linux developers and AI engineers: predictive NVIDIA VRAM OOM alerts, async Docker streaming, and a TCP/Docker port manager CLI.',
+            'Lightweight Linux dashboard published on PyPI that tracks GPU/VRAM usage, Docker containers, and stuck ports in real time to prevent crashes.',
           problem:
             'Engineers running local models (PyTorch, Ollama, vLLM, ComfyUI) and Docker stacks on Linux lose time to sudden GPU OOM crashes, thermal throttling, and orphaned dev servers holding TCP ports.',
           solution:
@@ -998,7 +1005,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'High-Scale Post-Sales · Kafka + Qdrant + ERP + CRM',
           badge: 'Enterprise · NDA-Safe',
           summary:
-            'Event-driven architecture intercepting service orders via webhook, recommending equivalent replacements via RAG + live ERP stock, syncing Zendesk CRM, and sending WhatsApp Magic Links for consumer approval.',
+            'Automates post-sales product exchanges: checks the order, finds an in-stock replacement with AI, updates support tickets, and sends a 1-click WhatsApp approval link.',
           problem:
             'Post-sales appliance exchanges required manual comparison of technical specs (capacity, wattage, voltage), ERP stock lookups, and slow back-and-forth support messaging.',
           solution:
@@ -1032,7 +1039,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           subtitle: 'B2B Platform · Next.js 16 + NestJS + BullMQ + pgvector',
           badge: 'Enterprise · NDA-Safe',
           summary:
-            'Multi-service commercial & financial management monorepo for marketplace sellers featuring BullMQ webhook ingestion, SQL expected-vs-actual payout views, and a `pgvector` schema RAG service for Text-to-SQL.',
+            'Reconciles marketplace sales, fees, shipping, and payouts automatically — and lets managers ask commercial and financial questions in plain language.',
           problem:
             'Sellers operating across multiple marketplaces (VTEX, Mercado Livre) lose margin visibility across installment fees (1x–12x), freight, rebates, and expected-vs-settled payouts.',
           solution:
