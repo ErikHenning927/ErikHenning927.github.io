@@ -2,7 +2,7 @@ export type Lang = 'pt' | 'en';
 
 export type DiagramId =
   | 'order-audit-lab'
-  | 'henning'
+  | 'ai-brain'
   | 'surucucu'
   | 'enterprise-exchange'
   | 'enterprise-reconciliation';
@@ -321,9 +321,9 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           ],
         },
         {
-          id: 'henning-workspace',
+          id: 'ai-brain-workspace',
           category: 'flagship',
-          title: 'Henning — Neural AI Workspace',
+          title: 'AI Brain — Neural AI Workspace',
           subtitle: 'SaaS Multi-Tenant de IA para Operações de E-commerce',
           badge: 'RLS + KMS + MCP',
           summary:
@@ -352,11 +352,11 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
             'Redis Pub/Sub',
             'MCP',
           ],
-          diagram: 'henning',
+          diagram: 'ai-brain',
           links: [
             {
               label: 'GitHub',
-              url: 'https://github.com/ErikHenning927/henning',
+              url: 'https://github.com/ErikHenning927/ai-brain',
               kind: 'github',
             },
           ],
@@ -856,9 +856,9 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           ],
         },
         {
-          id: 'henning-workspace',
+          id: 'ai-brain-workspace',
           category: 'flagship',
-          title: 'Henning — Neural AI Workspace',
+          title: 'AI Brain — Neural AI Workspace',
           subtitle: 'Multi-Tenant AI SaaS for E-commerce Operations',
           badge: 'RLS + KMS + MCP',
           summary:
@@ -887,11 +887,11 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
             'Redis Pub/Sub',
             'MCP',
           ],
-          diagram: 'henning',
+          diagram: 'ai-brain',
           links: [
             {
               label: 'GitHub',
-              url: 'https://github.com/ErikHenning927/henning',
+              url: 'https://github.com/ErikHenning927/ai-brain',
               kind: 'github',
             },
           ],

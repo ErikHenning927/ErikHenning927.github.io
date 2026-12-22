@@ -91,9 +91,9 @@ export function ArchDiagram({ id, compact = false }: ArchDiagramProps) {
     );
   }
 
-  if (id === 'henning') {
+  if (id === 'ai-brain') {
     return (
-      <svg viewBox="0 0 640 300" className={cls} role="img" aria-label="Henning Multi-Tenant AI Workspace Architecture">
+      <svg viewBox="0 0 640 300" className={cls} role="img" aria-label="AI Brain Multi-Tenant AI Workspace Architecture">
         <defs>
           <linearGradient id="hn-bg" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stopColor="#091322" />
@@ -150,7 +150,7 @@ export function ArchDiagram({ id, compact = false }: ArchDiagramProps) {
         <line x1="384" y1="154" x2="436" y2="154" stroke="#38bdf8" strokeWidth="1.4" markerEnd="url(#hn-arr)" />
         <path d="M 384 180 L 412 180 L 412 238 L 436 238" fill="none" stroke="#38bdf8" strokeWidth="1.4" markerEnd="url(#hn-arr)" />
 
-        <text x="320" y="286" fill="#64748b" fontSize="9" fontFamily="JetBrains Mono, monospace" textAnchor="middle">HENNING · MULTI-TENANT AI WORKSPACE</text>
+        <text x="320" y="286" fill="#64748b" fontSize="9" fontFamily="JetBrains Mono, monospace" textAnchor="middle">AI BRAIN · MULTI-TENANT AI WORKSPACE</text>
       </svg>
     );
   }
